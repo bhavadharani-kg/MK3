@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MK3 - Discover fashion beyond limits.">
+  <title>MK3 | Fashion Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    MK3 NEW SEASON COLLECTION — DISCOVER YOUR STYLE
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#home">MK<span>3</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#style-studio">Style Studio</a>
+      <a href="#about">About MK3</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">♡ <span id="wishCount">0</span></button>
+      <button class="icon-btn" id="cartToggle" aria-label="Shopping bag">Bag <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <section class="search-panel" id="searchPanel">
+    <input type="search" id="searchInput" placeholder="Search outfits, shoes, accessories...">
+    <button class="primary-btn" id="searchButton">Search</button>
+  </section>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE NEW FASHION DESTINATION</p>
+        <h1>Style is not<br>just worn. <span>Owned.</span></h1>
+        <p class="hero-description">
+          Discover fashion that expresses who you are.
+          Explore new collections, timeless essentials and bold styles.
+        </p>
+        <a href="#shop" class="primary-btn">EXPLORE COLLECTIONS ↗</a>
+        <p class="hero-note">FASHION • STYLE • YOU</p>
+      </div>
+      <div class="hero-index">MK3 / 001</div>
+    </section>
+
+    <section class="benefits">
+      <div>✦ CURATED FASHION</div>
+      <div>✦ STYLE DISCOVERY</div>
+      <div>✦ EASY SHOPPING</div>
+      <div>✦ YOUR STYLE, YOUR WAY</div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE YOUR WORLD</p>
+          <h2>Shop by <span>category</span></h2>
+        </div>
+        <p>Find the look that feels like you.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#shop" class="category-card" data-category-link="Women">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Full-length women's fashion model">
+          <div><h3>WOMEN</h3><span>Explore collection ↗</span></div>
+        </a>
+        <a href="#shop" class="category-card" data-category-link="Men">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Full-length fashion editorial">
+          <div><h3>MEN</h3><span>Explore collection ↗</span></div>
+        </a>
+        <a href="#shop" class="category-card" data-category-link="Footwear">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Fashion footwear product">
+          <div><h3>FOOTWEAR</h3><span>Explore collection ↗</span></div>
+        </a>
+        <a href="#shop" class="category-card" data-category-link="Accessories">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85" alt="Fashion accessories">
+          <div><h3>ACCESSORIES</h3><span>Explore collection ↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE MK3 EDIT</p>
+          <h2>Find your <span>next look</span></h2>
+        </div>
+        <p>Explore the latest styles selected for you.</p>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Women">Women</button>
+          <button class="filter-btn" data-filter="Men">Men</button>
+          <button class="filter-btn" data-filter="Footwear">Footwear</button>
+          <button class="filter-btn" data-filter="Accessories">Accessories</button>
+        </div>
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+
+      <p class="result-count" id="resultCount"></p>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="style-banner" id="style-studio">
+      <div class="style-banner-image"></div>
+      <div class="style-banner-content">
+        <p class="eyebrow">YOUR PERSONAL STYLE SPACE</p>
+        <h2>Build a look.<br><span>Make it yours.</span></h2>
+        <p>Explore outfit ideas and discover combinations for your everyday style.</p>
+        <button class="light-btn" id="openStudio">ENTER STYLE STUDIO ↗</button>
+      </div>
+    </section>
+
+    <section class="section studio-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A LITTLE STYLE INSPIRATION</p>
+          <h2>Style <span>your moment</span></h2>
+        </div>
+      </div>
+      <div class="studio-grid">
+        <article class="studio-card">
+          <div class="studio-number">01</div>
+          <h3>Everyday Edit</h3>
+          <p>Comfortable and effortless looks for everyday life.</p>
+        </article>
+        <article class="studio-card">
+          <div class="studio-number">02</div>
+          <h3>Occasion Ready</h3>
+          <p>Find outfits for celebrations, events and special days.</p>
+        </article>
+        <article class="studio-card">
+          <div class="studio-number">03</div>
+          <h3>Street Culture</h3>
+          <p>Express your personality through bold streetwear.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter" id="about">
+      <p class="eyebrow">WELCOME TO THE MK3 WORLD</p>
+      <h2>Fashion moves.<br><span>You define it.</span></h2>
+      <p>Get updates about new collections and style inspiration.</p>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button class="primary-btn" type="submit">JOIN MK3 ↗</button>
+      </form>
+      <p class="form-message" id="newsletterMessage"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home">MK<span>3</span></a>
+    <p>FASHION • STYLE • YOU</p>
+    <p>SHOP BEYOND LIMITS.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#style-studio">Style Studio</a>
+    </div>
+    <small>© 2026 MK3. All rights reserved.</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="side-panel" id="cartPanel">
+    <div class="panel-heading">
+      <h2>Your Shopping Bag</h2>
+      <button class="close-btn" data-close>×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <div><span>Delivery</span><strong id="deliveryCharge">₹0</strong></div>
+      <div class="total-line"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button class="primary-btn full-btn" id="checkoutButton">CONTINUE TO CHECKOUT</button>
+      <p class="demo-note">Demo checkout only. No real payment will be collected.</p>
+    </div>
+  </aside>
+
+  <aside class="side-panel" id="wishlistPanel">
+    <div class="panel-heading">
+      <h2>Your Wishlist</h2>
+      <button class="close-btn" data-close>×</button>
+    </div>
+    <div id="wishlistItems" class="cart-items"></div>
+  </aside>
+
+  <div class="modal" id="productModal">
+    <button class="close-btn modal-close" data-close>×</button>
+    <div id="productModalContent"></div>
+  </div>
+
+  <div class="modal studio-modal" id="studioModal">
+    <button class="close-btn modal-close" data-close>×</button>
+    <p class="eyebrow">MK3 STYLE STUDIO</p>
+    <h2>Discover your style</h2>
+    <p>Choose an occasion and let MK3 suggest a starting outfit idea.</p>
+    <label for="occasionSelect">Choose your occasion</label>
+    <select id="occasionSelect">
+      <option value="Everyday">Everyday</option>
+      <option value="College">College</option>
+      <option value="Party">Party</option>
+      <option value="Work">Work</option>
+      <option value="Celebration">Celebration</option>
+    </select>
+    <button class="primary-btn full-btn" id="generateStyle">CREATE MY STYLE</button>
+    <div id="styleResult" class="style-result"></div>
+  </div>
+
+  <div class="modal checkout-modal" id="checkoutModal">
+    <button class="close-btn modal-close" data-close>×</button>
+    <p class="eyebrow">MK3 CHECKOUT PREVIEW</p>
+    <h2>Order summary</h2>
+    <div id="checkoutSummary"></div>
+    <p class="demo-note">This is a student project demonstration. No order or payment will be processed.</p>
+    <button class="primary-btn full-btn" data-close>CONTINUE SHOPPING</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
